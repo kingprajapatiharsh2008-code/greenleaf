@@ -1,0 +1,6 @@
+{
+  "name": "GreenLeaf Café & Bakery",
+  "description": "Specialty coffee shop and artisan bakery in Downtown Springfield, CA. Featuring online ordering, table reservations, loyalty rewards, live chat assistant, and fresh menu items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

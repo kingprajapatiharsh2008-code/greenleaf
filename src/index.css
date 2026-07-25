@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: #2E7D32;
+    --primary-hover: #236328;
+    --secondary: #4CAF50;
+    --accent: #FFC107;
+    --accent-dark: #D97706;
+    --bg-main: #FAFAFA;
+    --bg-natural: #F4F7F2;
+    --bg-surface: #FFFFFF;
+    --text-main: #333333;
+    --text-forest: #1C2818;
+    --border-natural: #E2EADF;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+  }
+
+  h1, h2, h3, .font-serif-headline {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom Natural Tones theme utilities */
+.bg-natural-main {
+  background-color: #FAFAFA;
+}
+
+.bg-natural-surface {
+  background-color: #F4F7F2;
+}
+
+.bg-forest-dark {
+  background-color: #1B431E;
+}
+
+.bg-forest-deeper {
+  background-color: #123315;
+}
+
+.text-forest-dark {
+  color: #1C2818;
+}
+
+.text-forest-primary {
+  color: #2E7D32;
+}
+
+.border-natural-soft {
+  border-color: #E2EADF;
+}
+
+.card-natural {
+  background-color: #FFFFFF;
+  border: 1px solid #E2EADF;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -2px rgba(46, 125, 50, 0.05);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-natural:hover {
+  border-color: #C4D8BF;
+  box-shadow: 0 10px 28px -4px rgba(46, 125, 50, 0.12);
+}
+
+.badge-natural-green {
+  background-color: #F1F7EF;
+  color: #2E7D32;
+  border: 1px solid #D4E5D1;
+}
+
+.badge-natural-amber {
+  background-color: #FFFBEB;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for natural theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A5C9A1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2E7D32;
+}
